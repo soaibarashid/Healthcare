@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Document</title>
+</head>
+<style>
+    *{
+        padding: 0;
+        margin: 0;
+    }
+    :root {
+    --red: #FF3F25;
+    --red-2: #FF6347;
+    --gray-light: #D6E8EB;
+    --black: #0C171A;
+    --black-2: #4B168C;
+    --black-3: #171717;
+    --black-4: #20265B;
+    --black-5: #020D2B;
+    --gray-dark: #EEF0F2;
+    --gray-1: #EFF8FA;
+    --gray-2: #FAF7EF;
+    --gray-3: #EEF1F9;
+    --gray-4: #F1FAFB;
+    --gray-5: #D7ECE4;
+    --gray-6: #F0F4F8;
+    --white: #FFFFFF;
+    --cayent: #BE8FEB;
+    --yellow: #FFEC21;
+    --yellow-2: #EFD813;
+    --yellow-3: #FDB517;
+    --green: #4CAF80;
+    --green-2: #38A0A7;
+    --green-3: #5DB996;
+    --pink: #F1AAFA;
+    --blue: #259CF4;
+    --blue-2: #3744FE;
+    --blue-3: #00A1DE;
+    --blue-4: #0B55E5;
+    --purple: #9588E8;
+    --border: #EEEFEF;
+    --border-2: #EDE8F3;
+    --border-3: #EBEDFF;
+    --border-4: #FFFFFF1A;
+    --border-5: rgba(2, 13, 43, 0.1);
+    --border-6: #FFFFFF33;
+    --border-7: rgba(12, 23, 26, 0.1);
+    --border-8: rgba(23, 23, 23, 0.1);
+    --border-9: rgba(32, 38, 91, 0.1);
+    --border-10: rgba(255, 255, 255, 0.2);
+    --border-11: rgba(255, 255, 255, 0.15);
+    --border-12: rgba(93, 50, 34, 0.1);
+    --color-title: #0C171A;
+    --color-paragraph: #666B68;
+    --color-text: #FFFFFFA6;
+    --color-text-2: rgba(12, 23, 26, 0.5);
+    --color-text-3: rgba(255, 255, 255, 0.65);
+    --color-text-4: rgba(255, 255, 255, 0.75);
+    --color-text-5: rgba(12, 23, 26, 0.2);
+    --bg-1: #FFFFFF0D;
+    --bg-2: #F5F5F3;
+    --bg-3: #611DB5;
+    --bg-4: #DBE6FB;
+}
+
+.meet .container-fluid{
+    background-image: url("https://micare.vercel.app/image/page-title/page-title-1.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 500px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+.meet .container-fluid h1{
+    padding-top: 210px;
+    padding-left: 60px;
+    color: white;
+    font-size: 70px;
+    font-weight: bold;
+}
+.meet .container-fluid h3{
+    line-height: 35px;
+    font-weight: 700;
+    vertical-align: middle;
+    color: var(--white);
+    padding-left: 70px;
+    font-size: 30px;
+    padding-top: 10px;
+
+}
+ 
+.professional .container{
+    margin-top: 120px;
+}
+.professional h6{
+    text-align: center;
+    color: var(--red-2);
+    font-weight: bold;
+    font-size: 20px;
+}
+.professional h1{
+    text-align: center;
+    font-weight: bold;
+    font-size: 50px;
+} 
+.professional .row .card {
+    margin-top: 60px;
+  
+}
+
+/* .card svg {
+  width: 48px;
+  fill: #333;
+  transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+} */
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(255, 255, 255, 0.2);
+}
+
+.card__content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  background-color: #f2f2f2;
+  transform: rotateX(-90deg);
+  transform-origin: bottom;
+  transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.card:hover .card__content {
+  transform: rotateX(0deg);
+}
+
+.card__title {
+padding-top:30px;
+  font-size: 20px;
+  color:black;
+  font-weight: bold;
+}
+.card__title:hover{
+    color: var(--red);
+}
+
+.card:hover svg {
+  scale: 0;
+}
+
+.card__description {
+  margin: 10px ;
+  font-size: 14px;
+  color: #777;
+  line-height: 1.4;
+}
+.professional .btn--block{
+  width: 90%;
+  height: 17%;
+  display: inline-block;
+  border-radius: 28px;
+  margin-left: 5px;
+  margin-top: 20px;
+  border: none;
+  font-weight: bold;
+  box-shadow: 5px 5px 5px 3px var(--red-2);
+}
+.professional .btn--block:hover{
+  background-color: var(--red-2);
+  box-shadow:none;
+  color: white;
+
+}
+.professional .btn--block span{
+  padding-left: 11px;
+}
+.professional .btn--block span:hover{
+  color: white;
+}
+@media screen and(min-width:1024px) {
+  .btn{
+    font-size: 1.5rem;
+  }
+}
+.advance .container .col-lg-6{
+  background-image: url("https://micare.vercel.app/image/section/item-section-why-h1.png");
+  border: 1px solid black;
+}
+
+</style>
+<body>
+    <section class="meet">
+         <div class="container-fluid">
+               <div class="head">
+                 <h1>Meet Our Doctors</h1>
+                 <h3>Home . Our Doctors </h3>
+               </div>
+            </div>
+    </section>
+    <section class="professional">
+    <div class="container">
+            <h6>Meet Our Doctors</h6>
+        <h1>Leading Medical Professionals<br>
+at Your Service</h1>
+<div class="row">
+    <div class="col-lg-3">
+        <div class="card">
+  <img src="https://micare.vercel.app/image/team-item/team-item-1.jpg" alt="">
+  <div class="card__content">
+    <p class="card__title">Rafael D. Bratcher</p>
+    <p class="card__description">Neurologist.</p>
+      <button class="btn--outline btn--block">Make Appoinment<span class="icon"><i class="fa-solid fa-arrow-right"></i></span></button>
+      
+    
+  </div>
+</div>
+  
+ 
+
+    </div>
+    <div class="col-lg-3">
+               <div class="card">
+  <img src="https://micare.vercel.app/image/team-item/team-item-2.jpg" alt="">
+  <div class="card__content">
+    <p class="card__title">Santiago K. Wilson</p>
+    <p class="card__description">Senior Dentist.</p>
+  <button class="btn--outline btn--block">Make Appoinment <span class="icon"><i class="fa-solid fa-arrow-right"></i></span></button>
+  </div>
+</div>
+    </div>
+    <div class="col-lg-3">
+               <div class="card">
+  <img src="https://micare.vercel.app/image/team-item/team-item-3.jpg" alt="">
+  <div class="card__content">
+    <p class="card__title">Micheal C. Simmons</p>
+    <p class="card__description">Medicine Specialist.</p>
+  <button class="btn--outline btn--block">Make Appoinment<span class="icon"><i class="fa-solid fa-arrow-right"></i></span></button>
+
+  </div>
+</div>
+    </div>
+    <div class="col-lg-3">
+               <div class="card">
+  <img src="https://micare.vercel.app/image/team-item/team-item-4.jpg" alt="">
+  <div class="card__content">
+    <p class="card__title">Columbus A. Davis</p>
+    <p class="card__description">Neuro Surgeon.</p>
+    <button class="btn--outline btn--block">Make Appoinment <span class="icon"><i class="fa-solid fa-arrow-right"></i></span></button>
+  </div>
+</div>
+    </div>
+</div>
+<div class="row">
+    <div class="col-lg-3">
+        <div class="card">
+  <img src="https://micare.vercel.app/image/team-item/team-item-9.jpg" alt="">
+  <div class="card__content">
+    <p class="card__title">John R. Schneider</p>
+    <p class="card__description">Neurologist.</p>
+      <button class="btn--outline btn--block">Make Appoinment <span class="icon"><i class="fa-solid fa-arrow-right"></i></span></button>
+  </div>
+</div>
+  
+ 
+
+    </div>
+    <div class="col-lg-3">
+               <div class="card">
+  <img src="https://micare.vercel.app/image/team-item/team-item-10.jpg" alt="">
+  <div class="card__content">
+    <p class="card__title">Darrin C. Heyward</p>
+    <p class="card__description">Senior Dentist.</p>
+  <button class="btn--outline btn--block">Make Appoinment <span class="icon"><i class="fa-solid fa-arrow-right"></i></span></button>
+  </div>
+</div>
+    </div>
+    <div class="col-lg-3">
+               <div class="card">
+  <img src="https://micare.vercel.app/image/team-item/team-item-11.jpg" alt="">
+  <div class="card__content">
+    <p class="card__title">Benjamin S. Gould</p>
+    <p class="card__description">Medicine Specialist.</p>
+  <button class="btn--outline btn--block">Make Appoinment <span class="icon"><i class="fa-solid fa-arrow-right"></i></span></button>
+
+  </div>
+</div>
+    </div>
+    <div class="col-lg-3">
+               <div class="card">
+  <img src="https://micare.vercel.app/image/team-item/team-item-12.jpg" alt="">
+  <div class="card__content">
+    <p class="card__title">Michael E. Simmons</p>
+    <p class="card__description">Neuro Surgeon.</p>
+    <button class="btn--outline btn--block">Make Appoinment <span class="icon"><i class="fa-solid fa-arrow-right"></i></span></button>
+
+</div>
+    </div>
+</div>
+    </div>
+
+    </section>
+    
+</body>
+</html>

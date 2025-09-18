@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Document</title>
+</head>
+<style>
+    *{
+    padding: 0;
+    margin: 0;
+}
+:root {
+    --red: #FF3F25;
+    --red-2: #FF6347;
+    --gray-light: #D6E8EB;
+    --black: #0C171A;
+    --black-2: #4B168C;
+    --black-3: #171717;
+    --black-4: #20265B;
+    --black-5: #020D2B;
+    --gray-dark: #EEF0F2;
+    --gray-1: #EFF8FA;
+    --gray-2: #FAF7EF;
+    --gray-3: #EEF1F9;
+    --gray-4: #F1FAFB;
+    --gray-5: #D7ECE4;
+    --gray-6: #F0F4F8;
+    --white: #FFFFFF;
+    --cayent: #BE8FEB;
+    --yellow: #FFEC21;
+    --yellow-2: #EFD813;
+    --yellow-3: #FDB517;
+    --green: #4CAF80;
+    --green-2: #38A0A7;
+    --green-3: #5DB996;
+    --pink: #F1AAFA;
+    --blue: #259CF4;
+    --blue-2: #3744FE;
+    --blue-3: #00A1DE;
+    --blue-4: #0B55E5;
+    --purple: #9588E8;
+    --border: #EEEFEF;
+    --border-2: #EDE8F3;
+    --border-3: #EBEDFF;
+    --border-4: #FFFFFF1A;
+    --border-5: rgba(2, 13, 43, 0.1);
+    --border-6: #FFFFFF33;
+    --border-7: rgba(12, 23, 26, 0.1);
+    --border-8: rgba(23, 23, 23, 0.1);
+    --border-9: rgba(32, 38, 91, 0.1);
+    --border-10: rgba(255, 255, 255, 0.2);
+    --border-11: rgba(255, 255, 255, 0.15);
+    --border-12: rgba(93, 50, 34, 0.1);
+    --color-title: #0C171A;
+    --color-paragraph: #666B68;
+    --color-text: #FFFFFFA6;
+    --color-text-2: rgba(12, 23, 26, 0.5);
+    --color-text-3: rgba(255, 255, 255, 0.65);
+    --color-text-4: rgba(255, 255, 255, 0.75);
+    --color-text-5: rgba(12, 23, 26, 0.2);
+    --bg-1: #FFFFFF0D;
+    --bg-2: #F5F5F3;
+    --bg-3: #611DB5;
+    --bg-4: #DBE6FB;
+}
+.medical .container-fluid{
+    background-image: url("https://micare.vercel.app/image/page-title/page-title-1.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 500px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+.medical .container-fluid h1{
+    padding-top: 210px;
+    padding-left: 98px;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+.medical .container-fluid h2{
+    /* line-height: 35px;
+    font-weight: 700; */
+    vertical-align: middle;
+    color: var(--white);
+    padding-left: 98px;
+    font-size: 60px;
+    padding-top: 10px;
+
+}
+.category .col-lg-9{
+    margin-top: 110px;
+    padding-right: 120px;
+    border: 1px solid black;
+
+}
+.category .container-fluid  img{
+    margin-right: 10px;
+}
+.category .container .col-lg-9.sidebar-item.sidebar-style-2 {
+    padding: 33px 40px 37px;
+    background-color: var(--gray-dark);
+    
+}
+.sidebar-item {
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    margin-bottom: 30px;
+    padding: 28px 30px 30px;
+    margin-top: 30px;
+}
+.sidebar-item.sidebar-style-2.sidebar-categories .title-content {
+    margin-bottom: 30px;
+}
+.sidebar-item.sidebar-style-2 .title-content {
+    padding-bottom: 21px;
+    border-bottom: 1px solid var(--red);
+    position: relative;
+}
+.sidebar-item.sidebar-style-2 .list .item .btn{
+    border: 1px solid var(--gray-5);
+    border-radius: 10px;
+    width: 90%;
+    font-size: 15px;
+    
+}
+.sidebar-item.sidebar-style-2 .list .item .btn:hover{
+    background-color: var(--red-2);
+    color: white;
+}
+.sidebar-item.sidebar-style-2 .list .item .btn span{
+    padding-left: 30px;
+    
+}
+.sidebar-item.sidebar-style-2 .list .item .btn span:hover{
+    color: white;
+}
+.being .container {
+    margin-top: 40px;
+}
+.being .container .col-lg-9 h4{
+    font-size: 35px;
+    font-weight: bold;
+
+}
+.being .container .col-lg-9 p{
+    margin-top: 30px;
+    color: var(--color-paragraph);
+}
+.being .container .col-lg-9 h5{
+    margin-top: 90px;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.being .container .col-lg-9 h6{
+    font-weight: bold;
+    font-size: 25px;
+    margin-top: 15px;
+
+}
+.being .container .col-lg-9 .wg-quote {
+    padding: 30px 80px 22px 50px;
+    background-color: var(--gray-light);
+    border-radius: 7px;
+}
+
+.mb-40 {
+    margin-bottom: 40px;
+}
+
+.being .container .col-lg-9.wg-quote .name-quote {
+    position: relative;
+    padding-left: 70px;
+}
+.tags{
+    margin-top: 30px;
+}
+.tags h4{
+    font-weight: bold;
+}
+.tags button{
+    background-color:var(--gray-dark) ;
+    width: 8%;
+    border-radius: 9px;
+    border: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+.tags button:hover{
+    background-color: var(--red);
+    color: white;
+
+}
+.pic img{
+    width: 200px;
+    height: 200px;
+    margin-top: 40px;
+}
+.pic h5{
+    padding-left: 20px;
+}
+.pic h6{
+    padding-left: 20px;
+    font-size: 10px;
+}
+.pic p{
+    color: var(--color-paragraph);
+     padding-left: 20px;
+}
+.pic .iconss{
+    padding-left: 20px;
+     color: var(--color-paragraph);
+}
+.pic .iconss i {
+    margin-left: 6px;
+}
+.pic .iconss i:hover{
+    color: var(--red);
+} 
+.commet .container {
+    background-color:#EEF0F2;
+    margin-top: 35px;
+}
+.commet .container h3{
+    padding-top: 30px;
+    padding-left: 30px;
+    font-weight: bold;
+}
+.commet .container p{
+    padding-left: 30px;
+    padding-bottom: 5px;
+    margin-top: 3px;
+    color: black;
+}
+.commet .container .input{
+    padding-left: 5px;
+}
+.commet .container .input-wrapper input {
+  background-color:  #ffffff;
+  border: none;
+  padding: 5px;
+  padding-left: 3px;
+  font-size: 1rem;
+  /* width: 13em; */
+  border-radius: 1rem;
+  color: var(--red);
+  box-shadow: 0 0.4rem #dfd9d9;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.input-wrapper input:focus {
+  outline-color: black
+}
+.commet .container .inpute-wrapper input {
+  background-color:  #ffffff;
+  border: none;
+  padding: 1.5rem;
+  font-size: 1rem;
+  width: 37em;
+  color: var(--red);
+  box-shadow: 0 0.4rem #dfd9d9;
+  cursor: pointer;
+  margin-left: 10px;
+  margin-top: 18px;
+}
+
+.inpute-wrapper input:focus {
+  outline-color: black
+}
+.commet .container button{
+    color: white;
+    background-color: var(--red);
+    width:25%;
+    height: 50px;
+    border-radius: 30px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    margin-top: 30px;
+    margin-left: 13px;
+    border: none;
+    font-weight: bold;
+    margin-bottom: 30px;
+
+}
+.commet .container button i{
+    padding-left: 15px;
+}
+.commet .container button:hover{
+    background-color: black;
+}
+.being .container .col-lg-3 .first{
+    border: 1px solid  #EEEFEF;
+}
+.being .container .col-lg-3 h3{
+    padding-top: 20px;
+    font-size: 19px;
+    font-weight: bold;
+}
+.being .container .col-lg-3 .col-md-4 img{
+    margin-top: 30px;
+}
+.being .container .col-lg-3 .col-md-8 .tex{
+    margin-left: 15px;
+    margin-top: 30px;
+    font-size: 12px;
+    color:var(--color-paragraph) ;
+}
+.being .container .col-lg-3 .col-md-8 p{
+    margin-left: 15px;
+    font-weight: bold;
+}
+.being .container .col-lg-3 .col-md-8 p:hover{
+    color: var(--red);
+}
+.being .container .col-lg-3 .second .card:hover {
+  transform: translate(0px, -16px);
+}
+.card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 360px;
+  border-radius: 24px;
+  line-height: 1.6;
+  transition: all 0.48s cubic-bezier(0.23, 1, 0.32, 1);
+  margin-right: 30px;
+  margin-top: 90px;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 36px;
+  border-radius: 22px;
+  color: #ffffff;
+  overflow: hidden;
+  background: #0a3cff;
+  transition: all 0.48s cubic-bezier(0.23, 1, 0.32, 1);
+ 
+}
+
+.content::before {
+  position: absolute;
+  content: "";
+  top: -4%;
+  left: 50%;
+  width: 90%;
+  height: 90%;
+  transform: translate(-50%);
+  background: #ced8ff;
+  z-index: -1;
+  transform-origin: bottom;
+
+  border-radius: inherit;
+  transition: all 0.48s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.content::after {
+  position: absolute;
+  content: "";
+  top: -8%;
+  left: 50%;
+  width: 80%;
+  height: 80%;
+  transform: translate(-50%);
+  background: #e7ecff;
+  z-index: -2;
+  transform-origin: bottom;
+  border-radius: inherit;
+  transition: all 0.48s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.content .link {
+  z-index: 1;
+  color: #fea000;
+  text-decoration: none;
+  font-family: inherit;
+  font-size: 16px;
+  transition: all 0.48s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.content .link:hover {
+  text-decoration: underline;
+}
+
+.card:hover .content::before {
+  rotate: -8deg;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.card:hover .content::after {
+  rotate: 8deg;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+.card .content button{
+    width: 60%;
+    height: 40px;
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+    color: white;
+    background-color: var(--red);
+    margin-top: 30px;
+}
+.card .content button:hover{
+    background-color: black;
+}
+.card .content button span{
+    font-size: 10px;
+    padding-left: 10px;
+    font-weight: bold;
+    color: white;
+}
+.card .content .i{
+    display: flex;
+}
+.card .content .i i{
+    font-size: 25px;
+}
+.card .content p{
+    font-size: 20px;
+    padding-left: 5px;
+}
+.card .content p:hover{
+    color: var(--red);
+}
+
+</style>
+<body>
+                <section class="medical">
+            <div class="container-fluid">
+              
+                 <h1>Home .Blog Details</h1>
+                 <h2>Navigating the Healthcare<br>System A Patient’s Guide</h2>
+              
+
+                    </div>
+                </div>
+                
+
+            </div>
+        </section>
+        <section class="category">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-9">
+                        <img src="https://micare.vercel.app/image/blog/image-blog-details.jpg" alt="">
+                    </div>
+                    <div class="col-lg-3">
+                         <div class="sidebar-item sidebar-style-2 sidebar-content sidebar-categories px-mobile-sm">
+                                    <h4 class="title-content">
+                                        Category
+                                    </h4>
+                                    <ul class="list">
+                                        <li class="item">
+                                        
+                                        <button type="button" class="btn btn-lg">Medicine care <span><i class="fa-solid fa-arrow-right"></i></span></button>
+                                        </li>
+                                          <li class="item">
+                                        
+                                        <button type="button" class="btn btn-lg">Dental care <span><i class="fa-solid fa-arrow-right"></i></span></button>
+                                        </li>
+                                          <li class="item">
+                                        
+                                        <button type="button" class="btn btn-lg">Child  care <span><i class="fa-solid fa-arrow-right"></i></span></button>
+                                        </li>
+                                          <li class="item">
+                                        
+                                        <button type="button" class="btn btn-lg">Eye  care <span><i class="fa-solid fa-arrow-right"></i></span></button>
+                                        </li>
+                                          <li class="item">
+                                        
+                                        <button type="button" class="btn btn-lg">Neurology Care <span><i class="fa-solid fa-arrow-right"></i></span></button>
+                                        </li>
+                                          <li class="item">
+                                        
+                                        <button type="button" class="btn btn-lg">Mental Health Care <span><i class="fa-solid fa-arrow-right"></i></span></button>
+                                        </li>
+                                          <li class="item">
+                                        
+                                        <button type="button" class="btn btn-lg">sergery Care<span><i class="fa-solid fa-arrow-right"></i></span></button>
+                                        </li>
+                          
+                                    </ul>
+                                </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="being">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-9">
+                        <h4>Comprehensive Medical Health Services Your Path to Optimal Well-being</h4>
+                        <p>When it comes to taking care of your health, having access to high-quality medical health services is essential. From preventive care to specialized treatments, medical services play a crucial role in ensuring that you live a long, healthy life. In this blog, we’ll explore the wide array of medical health services available, how they benefit your health, and how to make the most of them.</p>
+                        <h5>Key Areas of Medical Health Services</h5>
+                        <p>Our project encompasses laser vision correction (LASIK, PRK, SMILE), cataract and glaucoma treatments, retinal therapies, and dry eye management, ensuring optimal care for diverse patient needs.</p>
+                        <h6>Preventive Care</h6>
+                        <p>Preventive care is designed to help individuals maintain optimal health and prevent the onset of illnesses. Services include regular check-ups, health screenings, vaccinations, and lifestyle counseling</p>
+                        <h6>Diagnostic Services</h6>
+                        <p>Accurate diagnosis is crucial for effective treatment. With advanced diagnostic tools like blood tests, imaging (X-rays, MRI, CT scans), and genetic testing, healthcare professionals</p>
+                        <div class="wg-quote mb-40">
+                                <h4 class="text">
+                                    "Design is not just what it looks like and feels like Design is how it works
+                                    brand is the story people tell about you when room."
+                                </h4>
+                            </div>
+                            <p>We redefine luxury travel with world-class private jet services designed for executives, entrepreneurs, and discerning travelers. Our commitment to excellence ensures a seamless, stress-free journey with personalized service, unmatched comfort, and the highest safety standards. Skip the crowds, bypass long security lines, and enjoy the convenience of flying on your schedule.</p>
+                            <hr>
+                             <div class="tags d-flex">
+    <h4>Popular Tags</h4>
+    <button>Medical</button>
+    <button>Dental</button>
+    <button>Doctors</button>
+ </div>
+ <div class="pic">
+       <div class="container">
+      <div class="row">
+        <div class="col-lg-3">
+            <img src="https://micare.vercel.app/image/avatar/avatar-comment.jpg" alt="">
+        </div>
+          <div class="col-lg-9">
+            <h5>Richard M. Fudge</h5>
+            <h6>Author</h6>
+            <p>By combining creativity with technical expertise, a web design agency crafts<br> unique responsive, and user-friendly websites that reflect brand</p>
+           <div class="iconss">
+             <i class="fa-brands fa-facebook"></i>
+             <i class="fa-brands fa-square-twitter"></i>
+             <i class="fa-solid fa-info"></i>
+             <i class="fa-solid fa-camera"></i>
+           </div>
+            
+          </div>
+      </div>
+    </div>
+ </div>
+ <hr>
+ <section class="commet">
+      <div class="container">
+            <h3>Leave a comments</h3>
+        <p>Your email address will not be published. Required fields are marked *</p>
+        <div class="input-wrapper d-flex">
+  <input type="text" placeholder="Full Name" name="text" class="input">
+  <div class="input-wrapper">
+  <input type="text" placeholder="Email Address" name="text" class="input">
+    <input type="text" placeholder="website" name="text" class="input">
+</div>
+</div>
+<div class="inpute-wrapper">
+  <input type="text" placeholder="Write Comments" name="text" class="input">
+</div>
+<button>Send Comments <span><i class="fa-solid fa-arrow-right"></i></span></button>
+    </div>
+ </section>
+
+                            
+ </div>
+
+                    <div class="col-lg-3">
+                      <div class="first">
+                          <h3>Recent News</h3>
+                        <div class="row">
+                            <div class="col-md-4">
+                                <img src="https://micare.vercel.app/image/blog/tf-post-list-1.jpg" alt="">
+                             </div>
+                               <div class="col-md-8">
+                                <p class="tex">
+                                    25 February 2025
+                                </p>
+                                <p>Future Healthcare Innovations in medical treatment.</p>
+
+                            </div>
+                            
+                            </div>
+                            <hr>
+                            <div class="row">
+                            <div class="col-md-4">
+                                <img src="https://micare.vercel.app/image/blog/tf-post-list-2.jpg" alt="">
+                             </div>
+                               <div class="col-md-8">
+                                <p class="tex">
+                                    25 February 2025
+                                </p>
+                                <p>Future Healthcare Innovations in medical treatment.</p>
+
+                            </div>
+                            
+                            </div>
+                            <hr>
+                              <div class="row">
+                            <div class="col-md-4">
+                                <img src="https://micare.vercel.app/image/blog/tf-post-list-3.jpg" alt="">
+                             </div>
+                               <div class="col-md-8">
+                                <p class="tex">
+                                    25 February 2025
+                                </p>
+                                <p>Future Healthcare Innovations in medical treatment.</p>
+
+                            </div>
+                            
+                            </div>
+                      </div>
+                      <div class="second">
+                         <div class="card">
+  <div class="content">
+    <h3>Find A Medical</h3>
+    <h1>Looking For Expert Medical Health care</h1>
+    <li>Advanced Medical Technology</li>
+    <li>Treatments & Services</li>
+    <button>Find Medical Care <span><i class="fa-solid fa-arrow-right"></i></span></button>
+    <div class="i">
+        <i class="fa-solid fa-phone-volume"></i>
+        <p>+1(234)43600</p>
+
+    </div>
+ 
+  
+  </div>
+</div>
+                      </div>
+                      <div class="third">
+                        <h5>Popular Tags</h5>
+                        <div class="btn d-flex">
+                            <button>Medical</button>
+                            <button>Health Care</button>
+                            <button>Child Care</button>
+                        </div>
+                         <div class="btne d-flex">
+                            <button>Dental</button>
+                            <button>Medicine</button>
+                            <button>Doctors</button>
+                        </div>
+                          <div class="btnes d-flex">
+                            <button>Treatments</button>
+                            <button>Lab Test</button>
+                            <button>X-Ray</button>
+                        </div>
+                      </div>
+                            
+                          
+                            
+
+
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    
+</body>
+</html>

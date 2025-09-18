@@ -1,0 +1,571 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+:root {
+    --red: #FF3F25;
+    --red-2: #FF6347;
+    --gray-light: #D6E8EB;
+    --black: #0C171A;
+    --black-2: #4B168C;
+    --black-3: #171717;
+    --black-4: #20265B;
+    --black-5: #020D2B;
+    --gray-dark: #EEF0F2;
+    --gray-1: #EFF8FA;
+    --gray-2: #FAF7EF;
+    --gray-3: #EEF1F9;
+    --gray-4: #F1FAFB;
+    --gray-5: #D7ECE4;
+    --gray-6: #F0F4F8;
+    --white: #FFFFFF;
+    --cayent: #BE8FEB;
+    --yellow: #FFEC21;
+    --yellow-2: #EFD813;
+    --yellow-3: #FDB517;
+    --green: #4CAF80;
+    --green-2: #38A0A7;
+    --green-3: #5DB996;
+    --pink: #F1AAFA;
+    --blue: #259CF4;
+    --blue-2: #3744FE;
+    --blue-3: #00A1DE;
+    --blue-4: #0B55E5;
+    --purple: #9588E8;
+    --border: #EEEFEF;
+    --border-2: #EDE8F3;
+    --border-3: #EBEDFF;
+    --border-4: #FFFFFF1A;
+    --border-5: rgba(2, 13, 43, 0.1);
+    --border-6: #FFFFFF33;
+    --border-7: rgba(12, 23, 26, 0.1);
+    --border-8: rgba(23, 23, 23, 0.1);
+    --border-9: rgba(32, 38, 91, 0.1);
+    --border-10: rgba(255, 255, 255, 0.2);
+    --border-11: rgba(255, 255, 255, 0.15);
+    --border-12: rgba(93, 50, 34, 0.1);
+    --color-title: #0C171A;
+    --color-paragraph: #666B68;
+    --color-text: #FFFFFFA6;
+    --color-text-2: rgba(12, 23, 26, 0.5);
+    --color-text-3: rgba(255, 255, 255, 0.65);
+    --color-text-4: rgba(255, 255, 255, 0.75);
+    --color-text-5: rgba(12, 23, 26, 0.2);
+    --bg-1: #FFFFFF0D;
+    --bg-2: #F5F5F3;
+    --bg-3: #611DB5;
+    --bg-4: #DBE6FB;
+}
+.department .container {
+  width: 100%;
+    margin-top: 50px;
+
+}
+.department .container h6{
+    text-align: center;
+    color: var(--red-2);
+    font-size: 20px;
+    padding-top: 80px;
+    font-weight: bold;
+}
+.department .container h1{
+    font-weight: bold;
+    padding-left: 20px;
+    text-align: center;
+    font-size: 40px;
+}
+.container .row{
+    display: flex;
+}
+.card {
+  position: relative;
+  width: 100%;
+  height: 340px;
+  background-image:url("https://micare.vercel.app/image/department-item/department-item-1.jpg") ;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  font-weight: bold;
+  border-radius: 15px;
+  cursor: pointer;
+
+  margin-top: 60px;
+}
+
+.card::before,
+.card::after {
+  position: absolute;
+  content: "";
+  width: 20%;
+  height: 20%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  font-weight: bold;
+  background-image:url("https://micare.vercel.app/image/department-item/department-item-1.jpg") ;
+  transition: all 0.5s;
+}
+
+.card::before {
+  top: 0;
+  right: 0;
+  border-radius: 0 15px 0 100%;
+}
+
+.card::after {
+  bottom: 0;
+  left: 0;
+  border-radius: 0 100%  0 15px;
+}
+
+.card:hover::before,
+.card:hover:after {
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+  transition: all 0.5s;
+}
+.hero {
+  position: relative;
+  width: 100%;
+  height: 340px;
+  background-image:url("https://micare.vercel.app/image/department-item/department-item-2.jpg") ;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  font-weight: bold;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 60px;
+
+}
+
+.hero::before,
+.hero::after {
+  position: absolute;
+  content: "";
+  width: 20%;
+  height: 20%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  font-weight: bold;
+   background-image:url("https://micare.vercel.app/image/department-item/department-item-2.jpg") ;
+  transition: all 0.5s;
+}
+
+.hero::before {
+  top: 0;
+  right: 0;
+  border-radius: 0 15px 0 100%;
+}
+
+.hero::after {
+  bottom: 0;
+  left: 0;
+  border-radius: 0 100%  0 15px;
+}
+
+.hero:hover::before,
+.hero:hover:after {
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+  transition: all 0.5s;
+}
+.des {
+  position: relative;
+  width: 100%;
+  height: 340px;
+  background-image:url("https://micare.vercel.app/image/department-item/department-item-3.jpg") ;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  font-weight: bold;
+  border-radius: 15px;
+  cursor: pointer;
+    margin-top: 60px;
+}
+
+.des::before,
+.des::after {
+  position: absolute;
+  content: "";
+  width: 20%;
+  height: 20%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  font-weight: bold;
+   background-image:url("https://micare.vercel.app/image/department-item/department-item-3.jpg") ;
+  transition: all 0.5s;
+}
+
+.des::before {
+  top: 0;
+  right: 0;
+  border-radius: 0 15px 0 100%;
+}
+
+.des::after {
+  bottom: 0;
+  left: 0;
+  border-radius: 0 100%  0 15px;
+}
+
+.des:hover::before,
+.des:hover:after {
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+  transition: all 0.5s;
+}
+
+.car {
+  background-image:url("https://micare.vercel.app/image/department-item/department-item-4.jpg") ;
+   position: relative;
+  width: 100%;
+  height: 340px;
+    display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  font-weight: bold;
+  border-radius: 15px;
+  cursor: pointer;
+    margin-top: 60px;
+  
+  
+  
+}
+
+.car::before,
+.car::after {
+  position: absolute;
+  content: "";
+  width: 20%;
+  height: 20%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  font-weight: bold;
+  background-image:url("https://micare.vercel.app/image/department-item/department-item-4.jpg") ;
+  transition: all 0.5s;
+}
+
+.card::before {
+  top: 0;
+  right: 0;
+  border-radius: 0 15px 0 100%;
+}
+
+.car::after {
+  bottom: 0;
+  left: 0;
+  border-radius: 0 100%  0 15px;
+}
+
+.car:hover::before,
+.car:hover:after {
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+  transition: all 0.5s;
+}
+.car1 {
+   background-image:url("https://micare.vercel.app/image/department-item/department-item-5.jpg") ;
+     position: relative;
+  width: 100%;
+  height: 340px;
+    display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  font-weight: bold;
+  border-radius: 15px;
+  cursor: pointer;
+    margin-top: 60px;
+  
+}
+
+.car1::before,
+.car1::after {
+  position: absolute;
+  content: "";
+  width: 20%;
+  height: 20%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  font-weight: bold;
+  background-image:url("https://micare.vercel.app/image/department-item/department-item-5.jpg") ;
+  transition: all 0.5s;
+}
+
+.car1::before {
+  top: 0;
+  right: 0;
+  border-radius: 0 15px 0 100%;
+}
+
+.car1::after {
+  bottom: 0;
+  left: 0;
+  border-radius: 0 100%  0 15px;
+}
+
+.car1:hover::before,
+.car1:hover:after {
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+  transition: all 0.5s;
+}
+
+.car2 {
+    position: relative;
+  width: 100%;
+  height: 340px;
+  background-image:url("https://micare.vercel.app/image/department-item/department-item-6.jpg") ;
+    display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  font-weight: bold;
+  border-radius: 15px;
+  cursor: pointer;
+    margin-top: 60px;
+
+}
+
+.car2::before,
+.car2::after {
+  position: absolute;
+  content: "";
+  width: 20%;
+  height: 20%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  font-weight: bold;
+  background-image:url("https://micare.vercel.app/image/department-item/department-item-6.jpg");
+  transition: all 0.5s;
+}
+
+.car2::before {
+  top: 0;
+  right: 0;
+  border-radius: 0 15px 0 100%;
+}
+
+.car2::after {
+  bottom: 0;
+  left: 0;
+  border-radius: 0 100%  0 15px;
+}
+
+.car2:hover::before,
+.car2:hover:after {
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+  transition: all 0.5s;
+}
+
+.department .icon{
+  padding-left: 5px;
+}
+.department .row h1{
+    text-align: center;
+    font-weight: bold;
+    font-size: 30px;
+    margin-top: 50px;
+}
+.department .row h1:hover{
+    color: var(--red);
+}
+.department .row p{
+    text-align: center;
+    padding-top: 6px;
+    font-size: 18px;
+    color: var(--color-paragraph);
+}
+
+.department .btn--block{
+  width: 90%;
+  height: 7%;
+  display: inline-block;
+  border-radius: 25px;
+  margin-left: 30px;
+  border: none;
+  font-weight: bold;
+  box-shadow: 5px 5px 5px 3px var(--red-2);
+}
+.department .btn--block:hover{
+  background-color: var(--red-2);
+  box-shadow:none;
+
+}
+@media screen and(min-width:1024px) {
+  .btn{
+    font-size: 1.5rem;
+  }
+}
+
+
+.medical .container-fluid{
+    background-image: url("https://micare.vercel.app/image/page-title/page-title-1.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 500px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+.medical .container-fluid h1{
+    padding-top: 210px;
+    padding-left: 60px;
+    color: white;
+    font-size: 70px;
+    font-weight: bold;
+}
+.medical .container-fluid h3{
+    line-height: 35px;
+    font-weight: 700;
+    vertical-align: middle;
+    color: var(--white);
+    padding-left: 70px;
+    font-size: 30px;
+    padding-top: 10px;
+
+}
+.lab .container{
+  margin-top:120px;
+  max-width: 700%;
+  background-color: var(--gray-light);
+}
+.lab .container h6{
+  color: var(--red-2);
+  font-weight: bold;
+  padding-top: 120px;
+}
+.lab .container h1{
+  font-weight: bold;
+  padding-top: 5px;
+}
+.vision .container {
+  margin-top: 100px;
+}
+.vision .container h5{
+  text-align: center;
+  font-weight: bold;
+  color: var(--red-2);
+
+}
+.vision .container h1{
+  text-align: center;
+  font-weight: bold;
+}
+.vision .container img{
+  margin-top: 40px;
+}
+
+ .vision .container .icons i{
+  font-size: 70px;
+  margin-top:30px ;
+
+  color: var(--blue-3);
+ }
+  .vision .container h4{
+    margin-top: 30px;
+    font-weight: bold;
+  }
+    .vision .container .icons p{
+      color:var(--color-paragraph) ;
+    padding-right: 300px;
+    padding-top: 100px;
+
+    }
+  .vision .icon i{
+     font-size: 70px;
+  margin-top:30px ;
+  color: var(--blue-3);
+
+  }
+    .vision .container .icon h4{
+    margin-top: 50px;
+    padding-left: 30px;
+    font-weight: bold;
+  }
+ .vision .container .icon {
+  display: flex;
+  /* border: 1px solid black; */
+  margin-top: 10px;
+ }
+   .vision .i i{
+     font-size: 70px;
+  margin-top:30px ;
+  color: var(--blue-3);
+
+  }
+    .vision .container .i h4{
+    margin-top: 50px;
+    padding-left: 30px;
+    font-weight: bold;
+  }
+ .vision .container .i {
+  display: flex;
+  /* border: 1px solid black; */
+  margin-top: 10px;
+ }
+ .doctors .container{
+  max-width: 1400px;
+  margin-top: 40px;
+ }
+ .doctors .container h1{
+  font-weight: bold;
+  text-align: center;
+  padding-top: 70px;
+  font-size: 50px;
+ }
+ .doctors .div img{
+  filter: saturate(0%);
+  width: 10%;
+  border: 2px solid white;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: all ease 0.4s;
+  cursor: pointer;
+  margin-left: 20px;
+  margin-top: 30px;
+  justify-content: center;
+
+ }
+ .doctors .div img:hover{
+    filter: saturate(100%);
+    width: 50%;
+ }
+ .marquee .container{
+  margin-top: 80px;
+    width: 100%;
+ }
+  .marquee .container img{
+    padding-top: 60px;
+  }
+ 
+
+
+
+
+
+
+
